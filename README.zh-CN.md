@@ -7,6 +7,7 @@
 <p>
   <a href="https://github.com/DeepLeap/humanwire/releases"><img src="https://img.shields.io/github/v/release/DeepLeap/humanwire?style=flat-square" alt="GitHub 版本" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-0D0D0D?style=flat-square&labelColor=0D0D0D&color=F2F5F1" alt="MIT License" /></a>
+  <a href="https://glama.ai/mcp/servers/DeepLeap/humanwire"><img src="https://glama.ai/mcp/servers/DeepLeap/humanwire/badges/score.svg" alt="DeepLeap/humanwire MCP server" /></a>
 </p>
 
 <p><a href="./README.md">English</a> | <b>简体中文</b></p>
